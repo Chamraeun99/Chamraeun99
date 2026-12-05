@@ -196,11 +196,7 @@ Friendly &nbsp;&amp;&nbsp; Collaborative
   <tr>
     <td valign="top" width="50%">
       <br/>
-      <h3>🏭 Medai GB Enterprise Co., Ltd.</h3>
-      <img src="https://img.shields.io/badge/2022--2026-7b2fff?style=flat-square&labelColor=0d1117"/>
-      &nbsp;
-      <img src="https://img.shields.io/badge/Counter%20Prize-0d1117?style=flat-square&logo=shopify&logoColor=7b2fff"/>
-      <br/><br/>
+    
      
     </td>
   </tr>
@@ -226,11 +222,7 @@ Friendly &nbsp;&amp;&nbsp; Collaborative
       <br/><br/>
       🎓
       <br/>
-      <b>Norton University</b>
       <br/>
-      <sub>Bachelor of Computer Science</sub>
-      <br/>
-      <sub>2022 – Present &nbsp;|&nbsp; Year 4</sub>
       <br/><br/>
     </td>
     <td align="center" width="50%">
@@ -239,9 +231,7 @@ Friendly &nbsp;&amp;&nbsp; Collaborative
       <br/><br/>
       🏫
       <br/>
-      <b>Srayang High School</b>
-      <br/>
-      <sub>General Education</sub>
+
       <br/>
       <sub>2019 – 2021 &nbsp;|&nbsp; Graduated Grade B</sub>
       <br/><br/>
