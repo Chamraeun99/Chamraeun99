@@ -7,7 +7,7 @@
 
 <br/>
 
-# 👋 Hey, I'm **Rom Chamraeun**
+# 👋 Hey, I'm **Zoro**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=C4B5FD&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+Student+%40+Norton+University;Full-Stack+Web+Developer;HTML+%C2%B7+CSS+%C2%B7+JS+%C2%B7+PHP+%C2%B7+React+%C2%B7+Laravel;Building+the+Future+from+Cambodia+%F0%9F%87%B0%F0%9F%87%AD)](https://github.com/chamraeun99)
 
