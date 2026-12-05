@@ -2,7 +2,8 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/chamraeun99/chamraeun99/main/professional.jpg" width="160" style="border-radius:50%;border:4px solid #7b2fff;" alt="Rom Chamraeun"/>
+<img src="https://raw.githubusercontent.com/chamraeun99/chamraeun99/main/professional.jpg" width="160" style="border-radius:50%;border:4px solid #7b2fff;" alt="Zoro
+"/>
 
 <br/>
 
