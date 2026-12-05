@@ -201,24 +201,7 @@ Friendly &nbsp;&amp;&nbsp; Collaborative
       &nbsp;
       <img src="https://img.shields.io/badge/Counter%20Prize-0d1117?style=flat-square&logo=shopify&logoColor=7b2fff"/>
       <br/><br/>
-      <ul>
-        <li>Managed prize counter operations for Freshy Juice promotions</li>
-        <li>Handled customer service and prize distribution</li>
-        <li>Maintained accurate records and inventory tracking</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <br/>
-      <h3>⚙️ Medai GB Enterprise Co., Ltd.</h3>
-      <img src="https://img.shields.io/badge/2022-4f46e5?style=flat-square&labelColor=0d1117"/>
-      &nbsp;
-      <img src="https://img.shields.io/badge/Operator's%20Assistant-0d1117?style=flat-square&logo=databricks&logoColor=4f46e5"/>
-      <br/><br/>
-      <ul>
-        <li>Assisted in operating the package filler machine for GB Beer</li>
-        <li>Ensured quality control and production consistency</li>
-        <li>Supported daily operational workflow and safety standards</li>
-      </ul>
+     
     </td>
   </tr>
 </table>
